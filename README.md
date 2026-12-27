@@ -1,7 +1,6 @@
 <a href="https://ltenorio.com/en/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/ambato-night.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ambato-day.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ambato-still.png">
     <source media="(prefers-color-scheme: dark)" srcset="assets/ambato-night.webp">
     <img src="assets/ambato-day.webp" width="100%" alt="Pixel art of a jacaranda in bloom next to a desk, by a window over Ambato and the Tungurahua volcano">
   </picture>
