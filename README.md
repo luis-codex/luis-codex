@@ -19,6 +19,18 @@ I build backends, APIs and event-driven services, the systems you don't see and 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://ltenorio.com/en/projects/linux-control-panel/"><img src="assets/linux-control-panel.webp" alt="The desktop split diagonally, dark on the left and light on the right, with the system menu, the workspaces, the launcher and the control center open"></a>
+    </td>
+    <td width="50%">
+      <b><a href="https://ltenorio.com/en/projects/linux-control-panel/">Linux Control Panel</a></b>
+      <br>
+      The control center Hyprland was missing, with glass that bends light. A menu bar, launcher, notifications and system monitor in a single Rust process.
+      <br>
+      <sub>Rust · GPUI · Wayland · D-Bus · <a href="https://github.com/luis-codex/linux-control-panel">Code</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://ltenorio.com/en/projects/draw/"><img src="assets/draw.webp" alt="An architecture diagram open in Draw, with the cursor of another person editing at the same time"></a>
       <br>
       <b><a href="https://ltenorio.com/en/projects/draw/">Draw</a></b>
